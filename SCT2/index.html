@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 02 - Stopwatch</title>
+
+  <!-- This line connects our HTML to our CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stopwatch-container">
+    <h1>Stopwatch</h1>
+
+    <!-- This is where the running time will be shown -->
+    <div class="display" id="display">00:00:00</div>
+
+    <!-- Buttons: each has an id so JavaScript can find and control it -->
+    <div class="buttons">
+      <button id="startBtn" class="btn start">Start</button>
+      <button id="pauseBtn" class="btn pause">Pause</button>
+      <button id="lapBtn" class="btn lap">Lap</button>
+      <button id="resetBtn" class="btn reset">Reset</button>
+    </div>
+
+    <!-- Lap times will be added here as list items by JavaScript -->
+    <ul class="lap-list" id="lapList"></ul>
+  </div>
+
+  <!-- This line connects our HTML to our JavaScript file.
+       It's placed at the bottom so the HTML loads first. -->
+  <script src="script.js"></script>
+</body>
+</html>
